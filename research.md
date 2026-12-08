@@ -13,7 +13,7 @@ title: ""
 
 **Collateral Constraints and The Transmission of Chinese Monetary Policy** (with [Yongqin Wang](https://fisf.fudan.edu.cn/en_show-112-156.html)). *Presented at [China Finance Annual Conference (2024)](http://www.jryj.org.cn/CN/news/news104.shtml).* *Under review*. [[English abstract available upon request]()] <!-- at [Social Sciences in China](https://en.wikipedia.org/wiki/Social_Sciences_in_China_(journal)) -->
 
-**[Quantifying the Economic Impacts of Heightened Global Uncertainty on Developing Economies](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6435574)** (with [Jongrim Ha](https://www.jongrimha.com/), [Ergys Islamaj](https://www.worldbank.org/en/about/people/e/ergys-islamaj), [Aaditya Mattoo](https://www.worldbank.org/en/about/people/a/aaditya-mattoo)). *Under review*. <!-- *Scheduled to present: [[EAEA 2025](https://www.eaeaweb.com/)\*] We examine how global uncertainty transmits to EMDEs from micro to macro.* -->
+**[The Effects of Global Uncertainty on Firms in Emerging and Developing Economies: Quantifying the Trade and Financial Channels](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6435574)** (with [Jongrim Ha](https://www.jongrimha.com/), [Ergys Islamaj](https://www.worldbank.org/en/about/people/e/ergys-islamaj), [Aaditya Mattoo](https://www.worldbank.org/en/about/people/a/aaditya-mattoo)). [**[<font color="red">Reproducibility package</font>](https://reproducibility.worldbank.org/catalog/690/study-description)**] <!-- *Scheduled to present: [[EAEA 2025](https://www.eaeaweb.com/)\*] We examine how global uncertainty transmits to EMDEs from micro to macro.* -->
 
 ## Selected work in progress
 
@@ -21,9 +21,9 @@ title: ""
 
 **Uncertainty, Exchange Rates and Monetary Policy Coordination** (with [Charles Engel](https://users.ssc.wisc.edu/~cengel/)).
 
-<!-- **The Excess Bond Premium and Monetary Policy Transmission in China** (with [Chenyu Mao](https://sites.google.com/view/chenyu-sophia-mao/home-page)). [Draft coming soon] *We build an SOE-adjusted EBP index for China and quantify its marginal effect on multi-dimensional PBoC shocks identified from distributional properties.* -->
-
 **Global and Local Uncertainties in Small Open Economies** (with [Shi Qiu](https://sites.google.com/view/shiqiu/home)). *Presented at MEG 2023, NASMES 2024, IAAE 2024, ESWC 2025, RISE 2026*. [[Slides](https://www.dropbox.com/scl/fi/690rsa9gvvnxmg567utid/global_and_local_uncertainty_slides.pdf?rlkey=ddz6o3kemf8017iaxhhkzcax6&st=e7htn42j&dl=0)] <!--  *Using natural disasters as instruments, we estimate the causal impact of domestic uncertainty across AEs and EMDEs.* -->
+
+**The Excess Bond Premium and Monetary Policy Transmission in China** (with [Chenyu Mao](https://sites.google.com/view/chenyu-sophia-mao/home-page)). <!-- [Draft coming soon] *We build an SOE-adjusted EBP index for China and quantify its marginal effect on multi-dimensional PBoC shocks identified from distributional properties.* -->
 
 ## Publication
 
